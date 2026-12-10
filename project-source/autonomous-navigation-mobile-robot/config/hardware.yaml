@@ -1,0 +1,11 @@
+l298n_differential_drive:
+  ros__parameters:
+    left_enable_pin: -1
+    left_forward_pin: -1
+    left_reverse_pin: -1
+    right_enable_pin: -1
+    right_forward_pin: -1
+    right_reverse_pin: -1
+    wheel_separation_m: -1.0
+    max_wheel_speed_mps: -1.0
+    cmd_vel_timeout_s: 0.5

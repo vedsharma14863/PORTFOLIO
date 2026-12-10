@@ -1,0 +1,5 @@
+camera_perception:
+  ros__parameters:
+    image_topic: /camera/image_raw
+    model_path: ""
+    labels_path: ""
